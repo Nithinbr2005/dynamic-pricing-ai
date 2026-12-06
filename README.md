@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dynamic Pricing AI
 
 A full-stack machine-learning portfolio application for observed-sales forecasting and transparent, hypothetical pricing analysis. A React + Vite dashboard calls a FastAPI service that loads and serves the **existing saved XGBoost pipeline**. The project does not train a model, apply prices, or claim a causal pricing effect.
@@ -190,3 +191,9 @@ npm run build
 ```
 
 Tests cover loading the saved pipeline, feature count/order contract, health and information routes, actual saved recommendations and warnings, prediction validation, and hypothetical simulation safeguards.
+=======
+# dynamic-pricing-ai
+Dynamic Pricing AI – ML-Based Sales Forecasting and Risk-Aware Pricing Simulation
+>>>>>>> origin/main
+code README.md
+
