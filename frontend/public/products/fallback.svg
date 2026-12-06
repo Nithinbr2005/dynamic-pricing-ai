@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">Illustrative electronics category placeholder</title>
+  <rect width="160" height="160" rx="18" fill="#111111"/>
+  <rect x="1" y="1" width="158" height="158" rx="17" fill="none" stroke="#303030" stroke-width="2"/>
+  <path d="M56 54h48a7 7 0 0 1 7 7v38a7 7 0 0 1-7 7H56a7 7 0 0 1-7-7V61a7 7 0 0 1 7-7Z" fill="#202020" stroke="#00E676" stroke-width="3"/>
+  <path d="M66 116h28" stroke="#FF3030" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="80" cy="86" r="13" fill="#111111" stroke="#777777" stroke-width="3"/>
+</svg>

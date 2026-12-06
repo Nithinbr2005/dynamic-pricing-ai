@@ -1,0 +1,57 @@
+{
+    "model_name": "XGBoost Without Epidemic",
+    "model_file": "dynamic_pricing_xgb_without_epidemic.pkl",
+    "target": "units_sold",
+    "problem_type": "regression",
+    "feature_count": 17,
+    "feature_columns": [
+        "product_id",
+        "store_id",
+        "price",
+        "discount",
+        "competitor_pricing",
+        "promotion",
+        "month",
+        "day_of_week",
+        "is_weekend",
+        "sales_lag_1",
+        "sales_lag_7",
+        "sales_lag_14",
+        "sales_rolling_mean_7",
+        "sales_rolling_mean_14",
+        "sales_rolling_std_7",
+        "weather_condition",
+        "seasonality"
+    ],
+    "categorical_features": [
+        "product_id",
+        "store_id",
+        "weather_condition",
+        "seasonality"
+    ],
+    "numerical_features": [
+        "price",
+        "discount",
+        "competitor_pricing",
+        "promotion",
+        "month",
+        "day_of_week",
+        "is_weekend",
+        "sales_lag_1",
+        "sales_lag_7",
+        "sales_lag_14",
+        "sales_rolling_mean_7",
+        "sales_rolling_mean_14",
+        "sales_rolling_std_7"
+    ],
+    "metrics": {
+        "test_mae": 17.8734,
+        "test_rmse": 23.6208,
+        "test_r2": 0.6177,
+        "test_wape": 20.79,
+        "validation_mae": 16.816,
+        "validation_rmse": 21.3564,
+        "validation_r2": 0.6579,
+        "validation_wape": 19.96
+    }
+}

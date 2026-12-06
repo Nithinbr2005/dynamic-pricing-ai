@@ -1,0 +1,45 @@
+{
+    "feature_columns": [
+        "product_id",
+        "store_id",
+        "price",
+        "discount",
+        "competitor_pricing",
+        "promotion",
+        "month",
+        "day_of_week",
+        "is_weekend",
+        "sales_lag_1",
+        "sales_lag_7",
+        "sales_lag_14",
+        "sales_rolling_mean_7",
+        "sales_rolling_mean_14",
+        "sales_rolling_std_7",
+        "weather_condition",
+        "seasonality",
+        "epidemic"
+    ],
+    "target_column": "units_sold",
+    "categorical_features": [
+        "product_id",
+        "store_id",
+        "weather_condition",
+        "seasonality"
+    ],
+    "numerical_features": [
+        "price",
+        "discount",
+        "competitor_pricing",
+        "promotion",
+        "month",
+        "day_of_week",
+        "is_weekend",
+        "sales_lag_1",
+        "sales_lag_7",
+        "sales_lag_14",
+        "sales_rolling_mean_7",
+        "sales_rolling_mean_14",
+        "sales_rolling_std_7",
+        "epidemic"
+    ]
+}
